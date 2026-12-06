@@ -23,6 +23,7 @@ AI-powered agricultural assistance platform for farmers in Bangladesh.
 - **Backend:** PHP (REST JSON endpoints + `.htaccess` `/api/*` routing)
 - **Database:** MySQL (3NF schema in `database/schema.sql`)
 - **External Services:** Google Gemini API (server-side), Open-Meteo Weather API
+- **API Testing:** Postman (`postman/CSE4104-7B-T04_APICollection.json`)
 
 ## Setup Instructions (XAMPP / Localhost)
 1. Copy or place the `KrishibondhuAI` folder inside `C:\xampp\htdocs\`.

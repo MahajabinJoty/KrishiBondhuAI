@@ -79,6 +79,8 @@ async function router() {
     document.getElementById('form-login').classList.toggle('hidden', hash !== 'login');
     document.getElementById('form-register').classList.toggle('hidden', hash !== 'register');
     document.getElementById('form-admin-login').classList.toggle('hidden', hash !== 'admin-login');
+    const tag = document.getElementById('auth-tagline');
+    if (tag) tag.textContent = hash === 'register' ? 'Join Our Farming Community' : 'Grow Smart, Farm Better';
     return;
   }
 
@@ -198,9 +200,9 @@ async function loadDashboard() {
     const data = await apiFetch(API.profile);
     currentUser = data.profile;
     document.getElementById('topbar-greeting').textContent = `Welcome back, ${currentUser.full_name}!`;
-    document.getElementById('topbar-name').textContent = currentUser.full_name;
+    document.getElementById('topbar-name').textContent = `${currentUser.full_name} ▾`;
     document.getElementById('topbar-role').textContent = currentUser.role === 'admin' ? 'Admin' : 'Farmer';
-    document.getElementById('dash-welcome').textContent = `স্বাগতম, ${currentUser.full_name}!`;
+    document.getElementById('dash-welcome').textContent = `Welcome back, ${currentUser.full_name}!`;
     document.getElementById('dash-location').textContent = `📍 ${currentUser.district || 'Dhaka'}`;
 
     document.getElementById('stat-scans').textContent = data.stats.total_scans;
@@ -214,17 +216,32 @@ async function loadDashboard() {
   } catch {}
 }
 
+function toggleProfileEdit(show) {
+  const form = document.getElementById('form-profile');
+  const view = document.getElementById('profile-readonly');
+  const editMode = show !== undefined ? show : form.classList.contains('hidden');
+  form.classList.toggle('hidden', !editMode);
+  view.classList.toggle('hidden', editMode);
+}
+
 async function loadProfile() {
   const data = await apiFetch(API.profile);
   const p = data.profile;
   document.getElementById('prof-name-display').textContent = p.full_name;
   document.getElementById('prof-email-display').textContent = p.email;
+  document.getElementById('view-prof-name').textContent = p.full_name || '-';
+  document.getElementById('view-prof-email').textContent = p.email || '-';
+  document.getElementById('view-prof-phone').textContent = p.phone_number || 'Not set';
+  document.getElementById('view-prof-location').textContent = [p.upazila, p.district, 'Bangladesh'].filter(Boolean).join(', ');
+  document.getElementById('view-prof-land').textContent = `${p.land_area_bigha || 1} Bigha`;
+
   document.getElementById('prof-name').value = p.full_name || '';
   document.getElementById('prof-phone').value = p.phone_number || '';
   document.getElementById('prof-district').value = p.district || '';
   document.getElementById('prof-upazila').value = p.upazila || '';
   document.getElementById('prof-land').value = p.land_area_bigha || 1;
   document.getElementById('prof-crop').value = p.primary_crop || '';
+  toggleProfileEdit(false);
 }
 
 document.getElementById('form-profile').addEventListener('submit', async (e) => {
@@ -283,6 +300,8 @@ async function handleLeafFile(file) {
   reader.onload = () => {
     document.getElementById('leaf-preview').src = reader.result;
     document.getElementById('preview-box').classList.remove('hidden');
+    document.getElementById('disease-empty').classList.add('hidden');
+    document.getElementById('disease-output').classList.add('hidden');
   };
   reader.readAsDataURL(file);
 
@@ -325,7 +344,7 @@ async function runScreening() {
     document.getElementById('res-prevention').textContent = r.prevention_tips_bn;
     document.getElementById('res-organic').textContent = r.organic_remedy_bn;
     document.getElementById('res-caution').textContent = r.caution_note;
-    document.getElementById('btn-retry-scan').classList.toggle('hidden', !r.is_unclear);
+    document.getElementById('btn-retry-scan').classList.remove('hidden');
     document.getElementById('disease-output').classList.remove('hidden');
   } catch (err) {
     showAlert('disease-alert', `${err.message}`);

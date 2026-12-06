@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KrishiBondhu AI — কৃষিবন্ধু এআই</title>
+  <title>KrishiBondhu AI — Smart Farming Starts Here</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -11,139 +11,163 @@
 </head>
 <body>
 
-  <!-- ==================== PUBLIC LANDING VIEW ==================== -->
+  <!-- ==================== 1. LANDING PAGE (HOME) ==================== -->
   <div id="view-home" class="public-page">
     <header class="top-nav">
       <div class="container nav-inner">
-        <a href="#home" class="brand">🌿 <span>KrishiBondhu AI</span></a>
+        <a href="#home" class="brand">
+          <span class="leaf-logo">🌿</span>
+          <span>KrishiBondhu AI</span>
+        </a>
         <nav class="nav-links">
           <a href="#home">Home</a>
-          <a href="#features" onclick="scrollToEl('features')">Features</a>
           <a href="#about" onclick="scrollToEl('about')">About</a>
-          <a href="#login" class="btn btn-primary btn-sm">Login / লগইন</a>
+          <a href="#features" onclick="scrollToEl('features')">Features</a>
+          <a href="#about" onclick="scrollToEl('about')">Contact</a>
+          <a href="#login" class="btn btn-dark-green btn-sm pill-btn">Login</a>
         </nav>
       </div>
     </header>
 
-    <section class="hero">
-      <div class="container hero-grid">
+    <section class="hero-mockup">
+      <div class="hero-bg-wrap">
+        <img src="images/hero-farmer.jpg" alt="Bangladeshi Farmer" class="hero-farmer-img">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-inner">
         <div class="hero-copy">
           <span class="pill">🌱 Smart Agriculture • Better Tomorrow</span>
-          <h1>Smart Farming Starts Here</h1>
+          <h1>Smart Farming<br>Starts Here</h1>
           <p class="hero-sub">
-            বাংলাদেশের কৃষকদের জন্য এআই-ভিত্তিক ফসলের রোগ স্ক্রিনিং, বাংলা কৃষি সহায়ক, আবহাওয়া তথ্য ও সার হিসাব — সব এক সহজ প্ল্যাটফর্মে।
+            AI-powered farming assistance to detect crop diseases, get expert guidance and make smarter decisions.
           </p>
+          <p class="hero-sub-bn">বাংলাদেশের কৃষকদের জন্য সহজ বাংলা কৃষি সহায়ক, রোগ স্ক্রিনিং, আবহাওয়া ও সার হিসাব।</p>
           <div class="hero-actions">
-            <a href="#register" class="btn btn-primary">Get Started →</a>
-            <a href="#login" class="btn btn-outline">Farmer Login</a>
-            <a href="#admin-login" class="btn btn-ghost">Admin Login</a>
-          </div>
-        </div>
-        <div class="hero-card">
-          <div class="hero-visual">
-            <div class="visual-badge">🌾 বাংলা-ফার্স্ট ও মোবাইল-বান্ধব</div>
-            <h3>সহজ ডিজিটাল কৃষি সহায়তা</h3>
-            <ul>
-              <li>📷 পাতার ছবি দিয়ে প্রাথমিক রোগ স্ক্রিনিং</li>
-              <li>🎙️ বাংলা লেখা ও ভয়েস প্রশ্নের উত্তর</li>
-              <li>🌦️ জেলা-ভিত্তিক আবহাওয়া সতর্কতা</li>
-              <li>🧮 বিঘা অনুযায়ী সুষম সার হিসাব</li>
-            </ul>
+            <a href="#register" class="btn btn-primary pill-btn">Get Started &rarr;</a>
+            <a href="#login" class="btn btn-outline pill-btn">Farmer Login</a>
+            <a href="#admin-login" class="btn btn-ghost">Admin</a>
           </div>
         </div>
       </div>
-    </section>
 
-    <section id="features" class="container features-section">
-      <div class="feature-grid">
-        <a href="#login" class="card feature-card">
-          <div class="icon-circle">🍃</div>
-          <h4>Crop Disease Screening</h4>
-          <p>রোগের প্রাথমিক লক্ষণ ও জৈব প্রতিরোধ পরামর্শ</p>
-        </a>
-        <a href="#login" class="card feature-card">
-          <div class="icon-circle">🎙️</div>
-          <h4>AI Farming Assistant</h4>
-          <p>সহজ বাংলায় কৃষি প্রশ্ন ও ভয়েস ইনপুট</p>
-        </a>
-        <a href="#login" class="card feature-card">
-          <div class="icon-circle">☁️</div>
-          <h4>Weather Information</h4>
-          <p>তাপমাত্রা, আর্দ্রতা ও ৫ দিনের পূর্বাভাস</p>
-        </a>
-        <a href="#login" class="card feature-card">
-          <div class="icon-circle">🧮</div>
-          <h4>Fertilizer Calculator</h4>
-          <p>জমির পরিমাণ অনুযায়ী ইউরিয়া, টিএসপি ও এমওপি হিসাব</p>
-        </a>
+      <div id="features" class="container hero-cards-wrap">
+        <div class="feature-grid">
+          <a href="#login" class="card feature-card">
+            <div class="icon-circle">🍃</div>
+            <div>
+              <h4>Crop Disease Screening</h4>
+              <p>Detect crop diseases</p>
+            </div>
+          </a>
+          <a href="#login" class="card feature-card">
+            <div class="icon-circle">🎙️</div>
+            <div>
+              <h4>AI Farming Assistant</h4>
+              <p>Get expert advice</p>
+            </div>
+          </a>
+          <a href="#login" class="card feature-card">
+            <div class="icon-circle">☁️</div>
+            <div>
+              <h4>Weather Information</h4>
+              <p>Check local weather</p>
+            </div>
+          </a>
+          <a href="#login" class="card feature-card">
+            <div class="icon-circle">🧮</div>
+            <div>
+              <h4>Fertilizer Calculator</h4>
+              <p>Calculate needs</p>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
 
     <section id="about" class="container about-section">
       <div class="caution-banner">
-        <strong>⚠️ গুরুত্বপূর্ণ নোট (Responsible AI):</strong>
-        KrishiBondhu AI একটি প্রাথমিক কৃষি সহায়তা প্ল্যাটফর্ম। এটি সরাসরি রোগ নির্ণয় বা কৃষি কর্মকর্তার বিকল্প নয়। যেকোনো জরুরি সিদ্ধান্তের আগে স্থানীয় কৃষি কর্মকর্তা বা সরকারি কৃষি হটলাইন <strong>৩৩৩১</strong>-এ পরামর্শ নিন।
+        <strong>⚠️ গুরুত্বপূর্ণ তথ্য (Responsible AI):</strong>
+        KrishiBondhu AI একটি প্রাথমিক কৃষি সহায়ক প্ল্যাটফর্ম। এটি সরাসরি রোগ নির্ণয় বা কৃষি কর্মকর্তার বিকল্প নয়। যেকোনো জরুরি পরামর্শের জন্য স্থানীয় কৃষি কর্মকর্তা অথবা সরকারি কৃষি কল সেন্টার <strong>৩৩৩১</strong>-এ যোগাযোগ করুন।
       </div>
     </section>
   </div>
 
-  <!-- ==================== AUTH VIEWS (LOGIN / REGISTER / ADMIN) ==================== -->
+  <!-- ==================== 2 & 3. LOGIN & REGISTRATION PAGES ==================== -->
   <div id="view-auth" class="auth-page hidden">
-    <div class="auth-box card">
-      <a href="#home" class="back-link">← Back to Home</a>
-      <div class="auth-brand">🌿 KrishiBondhu AI</div>
-
-      <!-- Farmer Login -->
-      <form id="form-login" class="auth-form hidden">
-        <h2>Welcome Back!</h2>
-        <p class="muted">আপনার অ্যাকাউন্টে লগইন করুন</p>
-        <div id="login-alert" class="alert hidden"></div>
-        <label>Email or Phone / ইমেইল বা ফোন</label>
-        <input type="text" id="login-id" placeholder="karim8@gmail.com" required>
-        <label>Password / পাসওয়ার্ড</label>
-        <div class="pw-wrap">
-          <input type="password" id="login-pw" placeholder="••••••••" required>
-          <button type="button" class="pw-toggle" onclick="togglePw('login-pw')">👁</button>
+    <div class="auth-scenic-bg"></div>
+    <div class="container auth-split">
+      <div class="auth-left">
+        <a href="#home" class="back-link">← Back to Home</a>
+        <div class="auth-hero-title">
+          <div class="auth-logo-big">🌿 KrishiBondhu AI</div>
+          <p id="auth-tagline" class="auth-tagline">Grow Smart, Farm Better</p>
         </div>
-        <button type="submit" class="btn btn-primary btn-full">Login / লগইন</button>
-        <p class="auth-switch">
-          Don't have an account? <a href="#register">Register</a> · <a href="#admin-login">Admin Login</a>
-        </p>
-        <div class="demo-hint">Demo Farmer: <code>karim8@gmail.com</code> / <code>password</code></div>
-      </form>
+      </div>
 
-      <!-- Separate Admin Login Route (FR-24) -->
-      <form id="form-admin-login" class="auth-form hidden">
-        <h2>Administrator Login</h2>
-        <p class="muted">Authorized system administrators only</p>
-        <div id="admin-login-alert" class="alert hidden"></div>
-        <label>Admin Email</label>
-        <input type="email" id="admin-login-id" placeholder="admin@krishibondhu.ai" required>
-        <label>Password</label>
-        <div class="pw-wrap">
-          <input type="password" id="admin-login-pw" placeholder="••••••••" required>
-          <button type="button" class="pw-toggle" onclick="togglePw('admin-login-pw')">👁</button>
-        </div>
-        <button type="submit" class="btn btn-primary btn-full">Admin Sign In</button>
-        <p class="auth-switch"><a href="#login">← Back to Farmer Login</a></p>
-        <div class="demo-hint">Demo Admin: <code>admin@krishibondhu.ai</code> / <code>password</code></div>
-      </form>
+      <div class="auth-box card">
+        <!-- Farmer Login -->
+        <form id="form-login" class="auth-form hidden">
+          <h2>Welcome Back!</h2>
+          <p class="muted center">Login to continue</p>
+          <div id="login-alert" class="alert hidden"></div>
+          <div class="input-icon">
+            <span>👤</span>
+            <input type="text" id="login-id" placeholder="Email or Phone" required>
+          </div>
+          <div class="input-icon pw-wrap">
+            <span>🔒</span>
+            <input type="password" id="login-pw" placeholder="Password" required>
+            <button type="button" class="pw-toggle" onclick="togglePw('login-pw')">👁</button>
+          </div>
+          <div class="auth-meta">
+            <label class="inline-check"><input type="checkbox" checked> Remember me</label>
+            <a href="#register" class="muted-link">Need account?</a>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full pill-btn">Login</button>
+          <p class="auth-switch">
+            Don't have an account? <a href="#register">Register</a> &middot; <a href="#admin-login">Admin Login</a>
+          </p>
+          <div class="demo-hint">Demo: <code>karim8@gmail.com</code> / <code>password</code></div>
+        </form>
 
-      <!-- Registration -->
-      <form id="form-register" class="auth-form hidden">
-        <h2>Create Your Account</h2>
-        <p class="muted">নতুন কৃষক অ্যাকাউন্ট তৈরি করুন</p>
-        <div id="reg-alert" class="alert hidden"></div>
-        <label>Full Name / পুরো নাম *</label>
-        <input type="text" id="reg-name" placeholder="যেমন: আব্দুল করিম" required>
-        <label>Phone Number / মোবাইল নম্বর</label>
-        <input type="text" id="reg-phone" placeholder="017XXXXXXXX">
-        <label>Email Address / ইমেইল *</label>
-        <input type="email" id="reg-email" placeholder="name@example.com" required>
-        <div class="row-2">
-          <div>
-            <label>District / জেলা</label>
-            <select id="reg-district">
+        <!-- Separate Admin Login Route (FR-24) -->
+        <form id="form-admin-login" class="auth-form hidden">
+          <h2>Admin Login</h2>
+          <p class="muted center">Authorized administrators only</p>
+          <div id="admin-login-alert" class="alert hidden"></div>
+          <div class="input-icon">
+            <span>🛡️</span>
+            <input type="email" id="admin-login-id" placeholder="Admin Email" required>
+          </div>
+          <div class="input-icon pw-wrap">
+            <span>🔒</span>
+            <input type="password" id="admin-login-pw" placeholder="Password" required>
+            <button type="button" class="pw-toggle" onclick="togglePw('admin-login-pw')">👁</button>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full pill-btn">Admin Sign In</button>
+          <p class="auth-switch"><a href="#login">← Back to Farmer Login</a></p>
+          <div class="demo-hint">Demo Admin: <code>admin@krishibondhu.ai</code> / <code>password</code></div>
+        </form>
+
+        <!-- Registration -->
+        <form id="form-register" class="auth-form hidden">
+          <h2>Create Your Account</h2>
+          <p class="muted center">Start your journey with KrishiBondhu AI</p>
+          <div id="reg-alert" class="alert hidden"></div>
+          <div class="input-icon">
+            <span>👤</span>
+            <input type="text" id="reg-name" placeholder="Full Name" required>
+          </div>
+          <div class="input-icon">
+            <span>✉️</span>
+            <input type="email" id="reg-email" placeholder="Email Address" required>
+          </div>
+          <div class="input-icon">
+            <span>📱</span>
+            <input type="text" id="reg-phone" placeholder="Phone Number (Optional)">
+          </div>
+          <div class="row-2">
+            <select id="reg-district" title="District">
               <option value="Dhaka">Dhaka</option>
               <option value="Khulna">Khulna</option>
               <option value="Rajshahi">Rajshahi</option>
@@ -153,24 +177,21 @@
               <option value="Barishal">Barishal</option>
               <option value="Mymensingh">Mymensingh</option>
             </select>
+            <input type="number" id="reg-land" step="0.1" min="0.1" value="1.0" placeholder="Land (Bigha)">
           </div>
-          <div>
-            <label>Land (Bigha / বিঘা)</label>
-            <input type="number" id="reg-land" step="0.1" min="0.1" value="1.0">
+          <div class="input-icon pw-wrap">
+            <span>🔒</span>
+            <input type="password" id="reg-pw" minlength="6" placeholder="Password (min 6 chars)" required>
+            <button type="button" class="pw-toggle" onclick="togglePw('reg-pw')">👁</button>
           </div>
-        </div>
-        <label>Password / পাসওয়ার্ড (min 6 chars) *</label>
-        <div class="pw-wrap">
-          <input type="password" id="reg-pw" minlength="6" placeholder="কমপক্ষে ৬ অক্ষর" required>
-          <button type="button" class="pw-toggle" onclick="togglePw('reg-pw')">👁</button>
-        </div>
-        <button type="submit" class="btn btn-primary btn-full">Register / নিবন্ধন</button>
-        <p class="auth-switch">Already have an account? <a href="#login">Login</a></p>
-      </form>
+          <button type="submit" class="btn btn-primary btn-full pill-btn">Register</button>
+          <p class="auth-switch">Already have an account? <a href="#login">Login</a></p>
+        </form>
+      </div>
     </div>
   </div>
 
-  <!-- ==================== AUTHENTICATED APP SHELL ==================== -->
+  <!-- ==================== 4-8. AUTHENTICATED APP SHELL ==================== -->
   <div id="view-app" class="app-shell hidden">
     <aside id="sidebar" class="sidebar">
       <div class="sidebar-brand">
@@ -182,13 +203,13 @@
         <a href="#disease" data-page="disease">🔍 Disease Screening</a>
         <a href="#assistant" data-page="assistant">💬 AI Assistant</a>
         <a href="#weather" data-page="weather">☀️ Weather Info</a>
-        <a href="#fertilizer" data-page="fertilizer">🧮 Fertilizer Calc</a>
+        <a href="#fertilizer" data-page="fertilizer">🧮 Fertilizer Calculator</a>
         <a href="#history" data-page="history">📜 Activity History</a>
         <a href="#profile" data-page="profile">👤 Profile</a>
         <a href="#admin" data-page="admin" id="nav-admin" class="hidden">🛡️ Admin Panel</a>
       </nav>
       <div class="sidebar-footer">
-        <button id="btn-logout" class="side-logout">🚪 Logout</button>
+        <button id="btn-logout" class="side-logout">↪ Logout</button>
       </div>
     </aside>
 
@@ -199,117 +220,178 @@
           <span id="topbar-greeting" class="topbar-title">Welcome back, Farmer!</span>
         </div>
         <div class="topbar-user">
+          <a href="#history" class="bell-btn" title="Activity History">🔔</a>
           <span id="topbar-role" class="badge">Farmer</span>
-          <a href="#profile" class="user-chip" id="topbar-name">User</a>
+          <a href="#profile" class="user-chip" id="topbar-name">Farmer ▾</a>
         </div>
       </header>
 
       <div class="app-content">
 
-        <!-- 1. FARMER DASHBOARD -->
+        <!-- 4. FARMER DASHBOARD -->
         <section id="page-dashboard" class="app-page hidden">
-          <div class="welcome-banner">
-            <div>
+          <div class="welcome-banner-mockup">
+            <div class="welcome-copy">
               <h2 id="dash-welcome">Welcome back, Farmer!</h2>
-              <p>একসাথে স্মার্ট ও নিরাপদ কৃষি চর্চা করি 🌱</p>
+              <p>Let's grow better together 🌱 · <span id="dash-location">📍 Dhaka</span></p>
             </div>
-            <span id="dash-location" class="pill pill-light">📍 Dhaka</span>
           </div>
 
           <div class="stats-grid">
-            <div class="card stat-card"><span class="stat-icon">🍃</span><div><strong id="stat-scans">0</strong><small>Total Scans</small></div></div>
-            <div class="card stat-card"><span class="stat-icon">💬</span><div><strong id="stat-chats">0</strong><small>AI Queries</small></div></div>
-            <div class="card stat-card"><span class="stat-icon">☀️</span><div><strong id="stat-weather">--°C</strong><small>Local Weather</small></div></div>
-            <div class="card stat-card"><span class="stat-icon">🧮</span><div><strong id="stat-calcs">0</strong><small>Calculations</small></div></div>
+            <div class="card stat-card"><span class="stat-icon icon-green">🍃</span><div><strong id="stat-scans">0</strong><small>Total Scans</small></div></div>
+            <div class="card stat-card"><span class="stat-icon icon-mint">💬</span><div><strong id="stat-chats">0</strong><small>AI Queries</small></div></div>
+            <div class="card stat-card"><span class="stat-icon icon-amber">☀️</span><div><strong id="stat-weather">--°C</strong><small>Weather</small></div></div>
+            <div class="card stat-card"><span class="stat-icon icon-blue">🧮</span><div><strong id="stat-calcs">0</strong><small>Calculations</small></div></div>
           </div>
 
-          <h3 class="section-label">Quick Actions / দ্রুত সেবা</h3>
+          <h3 class="section-label">Quick Actions</h3>
           <div class="quick-grid">
-            <a href="#disease" class="card quick-btn">📷 Scan Crop Leaf<small>পাতার রোগ পরীক্ষা</small></a>
-            <a href="#assistant" class="card quick-btn">🎙️ Ask AI Assistant<small>বাংলা কৃষি পরামর্শ</small></a>
-            <a href="#weather" class="card quick-btn">🌦️ Check Weather<small>আবহাওয়া সতর্কতা</small></a>
-            <a href="#fertilizer" class="card quick-btn">🧮 Calculate Fertilizer<small>সারের পরিমাণ হিসাব</small></a>
+            <a href="#disease" class="card quick-btn"><span class="q-ico">🍃</span> Scan Crop Leaf</a>
+            <a href="#assistant" class="card quick-btn"><span class="q-ico">💬</span> Ask AI Assistant</a>
+            <a href="#weather" class="card quick-btn"><span class="q-ico">☀️</span> Check Weather</a>
+            <a href="#fertilizer" class="card quick-btn"><span class="q-ico">🧮</span> Calculate Fertilizer</a>
           </div>
         </section>
 
-        <!-- 2. CROP DISEASE SCREENING -->
+        <!-- 5. USER PROFILE -->
+        <section id="page-profile" class="app-page hidden">
+          <div class="page-head">
+            <h2>My Profile</h2>
+            <button id="btn-toggle-edit-profile" class="btn btn-primary btn-sm" onclick="toggleProfileEdit()">Edit Profile</button>
+          </div>
+          <div class="two-col">
+            <div class="card profile-summary">
+              <div class="avatar-lg">👨‍🌾</div>
+              <h3 id="prof-name-display">-</h3>
+              <p id="prof-email-display" class="muted">-</p>
+              <span class="badge">Active</span>
+            </div>
+            <div class="card">
+              <h3>Personal Information</h3>
+              <div id="profile-alert" class="alert hidden"></div>
+
+              <!-- Read-only info view (matches mockup) -->
+              <div id="profile-readonly" class="info-table">
+                <div><span>Full Name</span><strong id="view-prof-name">-</strong></div>
+                <div><span>Email</span><strong id="view-prof-email">-</strong></div>
+                <div><span>Phone</span><strong id="view-prof-phone">-</strong></div>
+                <div><span>Location</span><strong id="view-prof-location">-</strong></div>
+                <div><span>Land Area</span><strong id="view-prof-land">-</strong></div>
+              </div>
+
+              <!-- Edit form -->
+              <form id="form-profile" class="hidden">
+                <label>Full Name</label>
+                <input type="text" id="prof-name" required>
+                <label>Phone Number</label>
+                <input type="text" id="prof-phone">
+                <div class="row-2">
+                  <div><label>District</label><input type="text" id="prof-district"></div>
+                  <div><label>Upazila</label><input type="text" id="prof-upazila"></div>
+                </div>
+                <div class="row-2">
+                  <div><label>Land Area (Bigha)</label><input type="number" id="prof-land" step="0.1" min="0.1"></div>
+                  <div><label>Primary Crop</label><input type="text" id="prof-crop" placeholder="e.g. Rice"></div>
+                </div>
+                <div class="hero-actions mt-1">
+                  <button type="submit" class="btn btn-primary btn-sm">Save Changes</button>
+                  <button type="button" class="btn btn-outline btn-sm" onclick="toggleProfileEdit(false)">Cancel</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. CROP DISEASE SCREENING -->
         <section id="page-disease" class="app-page hidden">
           <div class="page-head">
-            <h2>Crop Disease Screening / ফসলের রোগ স্ক্রিনিং</h2>
-            <p class="muted">ফসল নির্বাচন করে আক্রান্ত পাতার স্পষ্ট ছবি আপলোড করুন।</p>
+            <div>
+              <h2>Crop Disease Screening</h2>
+              <p class="muted">Upload a clear image of the crop leaf</p>
+            </div>
           </div>
 
           <div class="two-col">
             <div class="card">
-              <label>Select Crop / ফসল নির্বাচন করুন</label>
+              <label>Select Crop / ফসল</label>
               <select id="disease-crop"></select>
 
               <div id="drop-zone" class="drop-zone">
                 <input type="file" id="leaf-input" accept="image/jpeg,image/png,image/webp" hidden>
                 <div class="drop-icon">☁️⬆️</div>
-                <p><strong>Drag & drop leaf image here</strong></p>
-                <p class="muted">JPG, PNG, WEBP (Max 5 MB)</p>
+                <p><strong>Drag &amp; drop image here</strong></p>
+                <p class="muted">or</p>
                 <button type="button" class="btn btn-primary btn-sm" onclick="document.getElementById('leaf-input').click()">Browse Files</button>
-              </div>
-
-              <div id="preview-box" class="preview-box hidden">
-                <img id="leaf-preview" alt="Leaf preview">
-                <button id="btn-analyze" class="btn btn-primary btn-full">🔍 Run Preliminary AI Screening</button>
               </div>
               <div id="disease-alert" class="alert hidden"></div>
             </div>
 
-            <div class="card" id="disease-result-card">
-              <h3>Screening Result / ফলাফল</h3>
-              <div id="disease-loading" class="loading-box hidden">⏳ ছবি বিশ্লেষণ করা হচ্ছে, অনুগ্রহ করে অপেক্ষা করুন...</div>
-              <div id="disease-empty" class="muted">বাম দিক থেকে একটি পাতার ছবি আপলোড করে স্ক্রিনিং শুরু করুন।</div>
+            <div class="card result-card-mockup" id="disease-result-card">
+              <div id="preview-box" class="preview-banner hidden">
+                <img id="leaf-preview" alt="Leaf preview">
+                <button id="btn-analyze" class="btn btn-primary btn-full">🔍 Run Preliminary AI Screening</button>
+              </div>
+              <div id="disease-loading" class="loading-box hidden">⏳ পাতার ছবি বিশ্লেষণ করা হচ্ছে...</div>
+              <div id="disease-empty" class="empty-result">
+                <div class="check-circle">🌿</div>
+                <strong>Ready for Screening</strong>
+                <p class="muted">Upload a clear crop leaf image on the left to inspect symptoms.</p>
+              </div>
               <div id="disease-output" class="hidden">
                 <div class="result-header">
                   <strong id="res-disease-name"></strong>
                   <span id="res-confidence" class="badge"></span>
                 </div>
                 <p><strong>লক্ষণ:</strong> <span id="res-symptoms"></span></p>
-                <p><strong>প্রতিরোধ টিপস:</strong> <span id="res-prevention"></span></p>
-                <p><strong>জৈব ও সাধারণ পরামর্শ:</strong> <span id="res-organic"></span></p>
+                <p><strong>প্রতিরোধ:</strong> <span id="res-prevention"></span></p>
+                <p><strong>জৈব পরামর্শ:</strong> <span id="res-organic"></span></p>
                 <div class="caution-banner" id="res-caution"></div>
-                <button id="btn-retry-scan" class="btn btn-outline btn-sm hidden">🔄 Try Another / Retry</button>
+                <button id="btn-retry-scan" class="btn btn-primary btn-sm mt-1">Try Another Image</button>
               </div>
             </div>
           </div>
         </section>
 
-        <!-- 3. BENGALI AI ASSISTANT + VOICE INPUT -->
+        <!-- 7. AI FARMING ASSISTANT -->
         <section id="page-assistant" class="app-page hidden">
           <div class="page-head">
-            <h2>AI Farming Assistant / বাংলা কৃষি সহায়ক</h2>
-            <p class="muted">কৃষি বিষয়ক যেকোনো প্রশ্ন বাংলায় লিখুন বা মাইক্রোফোনে বলুন।</p>
+            <div>
+              <h2>AI Farming Assistant</h2>
+              <p class="muted">Ask anything about farming and get expert advice from AI.</p>
+            </div>
           </div>
 
           <div class="chips-row">
-            <button class="chip" onclick="usePrompt('ধানের পাতায় বাদামী দাগ হলে কী করব?')">ধানের পাতায় দাগ</button>
-            <button class="chip" onclick="usePrompt('আলুর নাবি ধসা রোগ প্রতিরোধের উপায় কী?')">আলুর নাবি ধসা</button>
+            <button class="chip" onclick="usePrompt('ধানের পাতায় দাগ হলে কী করব?')">ধানের পাতায় দাগ</button>
+            <button class="chip" onclick="usePrompt('আলুর নাবি ধসা প্রতিরোধের উপায় কী?')">আলুর নাবি ধসা</button>
             <button class="chip" onclick="usePrompt('টমেটো গাছে কখন সেচ ও সার দেব?')">টমেটো পরিচর্যা</button>
           </div>
 
-          <div class="card chat-box">
-            <div id="chat-messages" class="chat-messages">
-              <div class="msg msg-bot">আসসালামু আলাইকুম! আমি কৃষিবন্ধু এআই। ফসল, রোগ বা চাষাবাদ সম্পর্কে আপনার প্রশ্ন লিখুন বা 🎙️ বাটনে চাপ দিয়ে বলুন।</div>
+          <div class="card chat-layout-mockup">
+            <div class="chat-main-col">
+              <div id="chat-messages" class="chat-messages">
+                <div class="msg msg-bot">আসসালামু আলাইকুম! আমি কৃষিবন্ধু এআই। আপনার ফসলের যেকোনো প্রশ্ন বাংলায় লিখুন বা 🎙️ বাটনে চাপ দিয়ে বলুন।</div>
+              </div>
+              <div id="chat-alert" class="alert hidden"></div>
+              <form id="form-chat" class="chat-input-row">
+                <button type="button" id="btn-voice" class="btn btn-outline" title="Voice Input (bn-BD)">🎙️</button>
+                <input type="text" id="chat-input" placeholder="Type your question... (বাংলায় প্রশ্ন লিখুন)" maxlength="1000" required>
+                <button type="submit" id="btn-send-chat" class="btn btn-primary">➤</button>
+              </form>
+              <small id="voice-status" class="muted"></small>
             </div>
-            <div id="chat-alert" class="alert hidden"></div>
-            <form id="form-chat" class="chat-input-row">
-              <button type="button" id="btn-voice" class="btn btn-outline" title="Voice Input (Bangla)">🎙️</button>
-              <input type="text" id="chat-input" placeholder="আপনার প্রশ্ন বাংলায় লিখুন..." maxlength="1000" required>
-              <button type="submit" id="btn-send-chat" class="btn btn-primary">Send ➤</button>
-            </form>
-            <small id="voice-status" class="muted"></small>
+            <div class="mascot-col">
+              <div class="mascot-bubble">Happy Farming</div>
+              <img src="images/agri-bot.jpg" alt="KrishiBondhu AI Mascot" class="mascot-img" onerror="this.style.display='none'">
+            </div>
           </div>
         </section>
 
-        <!-- 4. WEATHER INFO -->
+        <!-- 8A. WEATHER INFO -->
         <section id="page-weather" class="app-page hidden">
           <div class="tab-bar">
-            <a href="#weather" class="tab active">☀️ Weather Information</a>
-            <a href="#fertilizer" class="tab">🧮 Fertilizer Calculator</a>
+            <a href="#weather" class="tab active">Weather Information</a>
+            <a href="#fertilizer" class="tab">Fertilizer Calculator</a>
           </div>
 
           <div class="card">
@@ -321,55 +403,61 @@
             <div id="weather-loading" class="loading-box hidden">⏳ আবহাওয়ার তথ্য আনা হচ্ছে...</div>
             <div id="weather-result" class="weather-grid hidden">
               <div class="weather-now">
-                <h3 id="wx-city">Dhaka</h3>
-                <div class="wx-temp" id="wx-temp">--°C</div>
-                <div id="wx-cond" class="muted">--</div>
-                <p>💧 Humidity: <strong id="wx-hum">--%</strong> · 💨 Wind: <strong id="wx-wind">-- km/h</strong></p>
+                <h4>Current Weather</h4>
+                <div id="wx-city" class="muted">Dhaka, Bangladesh</div>
+                <div class="wx-hero-row">
+                  <span class="wx-sun">☀️</span>
+                  <div>
+                    <div class="wx-temp" id="wx-temp">--°C</div>
+                    <div id="wx-cond" class="muted">--</div>
+                  </div>
+                </div>
+                <p class="mt-1">Humidity: <strong id="wx-hum">--%</strong> &nbsp; Wind: <strong id="wx-wind">-- km/h</strong></p>
                 <div class="advisory-box" id="wx-advisory"></div>
                 <div class="caution-banner" id="wx-caution"></div>
               </div>
-              <div>
-                <h4>5-Day Forecast / ৫ দিনের পূর্বাভাস</h4>
+              <div class="forecast-panel">
+                <h4>5-Day Forecast</h4>
                 <div id="wx-forecast" class="forecast-row"></div>
               </div>
             </div>
           </div>
         </section>
 
-        <!-- 5. FERTILIZER CALCULATOR -->
+        <!-- 8B. FERTILIZER CALCULATOR -->
         <section id="page-fertilizer" class="app-page hidden">
           <div class="tab-bar">
-            <a href="#weather" class="tab">☀️ Weather Information</a>
-            <a href="#fertilizer" class="tab active">🧮 Fertilizer Calculator</a>
+            <a href="#weather" class="tab">Weather Information</a>
+            <a href="#fertilizer" class="tab active">Fertilizer Calculator</a>
           </div>
 
           <div class="two-col">
             <div class="card">
-              <h3>Fertilizer Calculator / সার হিসাব</h3>
+              <h3>Fertilizer Calculator</h3>
               <form id="form-fert">
                 <label>Crop / ফসল *</label>
                 <select id="fert-crop" required></select>
                 <div class="row-2">
                   <div>
-                    <label>Land Area / জমির পরিমাণ *</label>
+                    <label>Land Area *</label>
                     <input type="number" id="fert-area" step="0.1" min="0.1" value="1.0" required>
                   </div>
                   <div>
                     <label>Unit / একক</label>
                     <select id="fert-unit">
-                      <option value="bigha">Bigha (বিঘা - ৩৩ শতক)</option>
+                      <option value="bigha">Bigha (বিঘা)</option>
                       <option value="decimal">Decimal (শতক)</option>
                       <option value="acre">Acre (একর)</option>
                     </select>
                   </div>
                 </div>
-                <button type="submit" class="btn btn-primary btn-full">Calculate Dosage / হিসাব করুন</button>
+                <button type="submit" class="btn btn-primary btn-full">Calculate Needs</button>
               </form>
               <div id="fert-alert" class="alert hidden"></div>
             </div>
 
             <div class="card">
-              <h3>Estimated Dosage / আনুমানিক সারের মাত্রা</h3>
+              <h3>Estimated Dosage</h3>
               <div id="fert-empty" class="muted">ফসল ও জমির পরিমাণ দিয়ে হিসাব করুন।</div>
               <div id="fert-result" class="hidden">
                 <p><strong id="fert-title"></strong> (<span id="fert-bigha"></span> বিঘা)</p>
@@ -385,10 +473,10 @@
           </div>
         </section>
 
-        <!-- 6. ACTIVITY HISTORY -->
+        <!-- ACTIVITY HISTORY -->
         <section id="page-history" class="app-page hidden">
           <div class="page-head">
-            <h2>Activity History / কার্যক্রমের ইতিহাস</h2>
+            <h2>Activity History</h2>
             <button class="btn btn-outline btn-sm" onclick="loadHistory()">🔄 Refresh</button>
           </div>
           <div class="history-tabs">
@@ -400,50 +488,7 @@
           <div id="history-list" class="history-list"></div>
         </section>
 
-        <!-- 7. USER PROFILE -->
-        <section id="page-profile" class="app-page hidden">
-          <div class="two-col">
-            <div class="card profile-summary">
-              <div class="avatar-lg">👨‍🌾</div>
-              <h3 id="prof-name-display">-</h3>
-              <p id="prof-email-display" class="muted">-</p>
-              <span class="badge">Active</span>
-            </div>
-            <div class="card">
-              <h3>Personal Information / প্রোফাইল তথ্য</h3>
-              <div id="profile-alert" class="alert hidden"></div>
-              <form id="form-profile">
-                <label>Full Name / পুরো নাম</label>
-                <input type="text" id="prof-name" required>
-                <label>Phone Number / মোবাইল</label>
-                <input type="text" id="prof-phone">
-                <div class="row-2">
-                  <div>
-                    <label>District / জেলা</label>
-                    <input type="text" id="prof-district">
-                  </div>
-                  <div>
-                    <label>Upazila / উপজেলা</label>
-                    <input type="text" id="prof-upazila">
-                  </div>
-                </div>
-                <div class="row-2">
-                  <div>
-                    <label>Land Area (Bigha)</label>
-                    <input type="number" id="prof-land" step="0.1" min="0.1">
-                  </div>
-                  <div>
-                    <label>Primary Crop</label>
-                    <input type="text" id="prof-crop" placeholder="e.g. Rice">
-                  </div>
-                </div>
-                <button type="submit" class="btn btn-primary">Save Changes</button>
-              </form>
-            </div>
-          </div>
-        </section>
-
-        <!-- 8. ADMIN PANEL (ROLE-PROTECTED) -->
+        <!-- ADMIN PANEL -->
         <section id="page-admin" class="app-page hidden">
           <div class="page-head">
             <h2>Admin Management Panel</h2>

@@ -13,7 +13,8 @@
 - `backend/weather/` — `weather.php`
 - `backend/admin/` — `users.php`, `update_user.php`, `logs.php`
 - `database/schema.sql` — 3NF MySQL schema & seed data
-- `postman/KrishiBondhuAI.postman_collection.json` — Postman collection
+- `postman/CSE4104-7B-T04_APICollection.json` — Postman collection
+- `documentation/CSE4104-7B-T04_BackendProgress.html` — Backend Progress Report (printable to PDF)
 
 ## API Endpoints
 | Method | Endpoint | Direct PHP Script | Auth |
