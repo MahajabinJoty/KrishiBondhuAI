@@ -1,35 +1,38 @@
-# KrishiBondhuAI
-AI-powered agricultural assistance platform for farmers in Bangladesh
+# KrishiBondhu AI
+AI-powered agricultural assistance platform for farmers in Bangladesh.
 
-# Team Information
-- Team Name: CSE4104-7B-T04
-- Section: 7B
-- Course: Software Development III (CSE 4104)
+## Team Information
+- **Team Name:** CSE4104-7B-T04 (Section 7B)
+- **Course:** Software Development III (CSE 4104)
+- **Members:**
+  1. Mahajabin Sultana Joty — 11230321245 (Team Leader)
+  2. Quazi Sadia Afrin — 11230321255
+  3. Afifa Rahman Tuktuke — 11230321270
 
-# Team Members
-1. Mahajabin Sultana Joty — 11230321245 (Team Leader)
-2. Quazi Sadia Afrin — 11230321255
-3. Afifa Rahman Tuktuke — 11230321270
+## Implemented Features
+- **Farmer & Admin Authentication:** Registration, Login, Separate Admin Login route, Logout, PHP Session security (`password_hash`, prepared statements).
+- **Farmer Dashboard & Profile:** Activity stats, quick actions, profile update (`district`, `upazila`, `land_area_bigha`).
+- **Crop Disease Screening:** Validated leaf image upload (JPG/PNG/WEBP, max 5 MB, server-side MIME check) + Google Gemini Vision preliminary screening in Bangla with mandatory caution banner.
+- **Bengali AI Farming Assistant:** Contextual Bangla Q&A via server-side Gemini API + optional Web Speech API (`bn-BD`) voice-to-text input.
+- **Fertilizer Calculation Support:** Crop-specific Urea, TSP, and MOP dosage calculation in Bigha/Decimal/Acre based on database reference guidelines.
+- **Weather Advisory:** Live weather & 5-day forecast via Open-Meteo API with localized Bangla farming advisories.
+- **Activity History & Admin Panel:** Unified user activity history plus admin user management, fertilizer guideline updates, and activity logs.
 
-# Proposed Features
-- User Registration and Login
-- Farmer Dashboard
-- AI-based Crop Disease Screening
-- Bengali AI Farming Assistant
-- Fertilizer Calculation Support
-- Weather-based Agricultural Advisory
-- User History
-- Admin Management
+## Technology Stack
+- **Frontend:** HTML5, CSS3, Vanilla JavaScript, Web Speech API
+- **Backend:** PHP (REST JSON endpoints + `.htaccess` `/api/*` routing)
+- **Database:** MySQL (3NF schema in `database/schema.sql`)
+- **External Services:** Google Gemini API (server-side), Open-Meteo Weather API
 
-# Technology Stack
-- Frontend: HTML, CSS, JavaScript
-- Backend: PHP
-- Database: MySQL
-- AI Integration: Google Gemini API
-- Voice Input: JavaScript Web Speech API
-- Weather Information: Weather API
+## Setup Instructions (XAMPP / Localhost)
+1. Copy or place the `KrishibondhuAI` folder inside `C:\xampp\htdocs\`.
+2. Start **Apache** and **MySQL** in the XAMPP Control Panel.
+3. Open **phpMyAdmin** (`http://localhost/phpmyadmin`) and import `database/schema.sql`.
+4. Copy `backend/config/config.example.php` to `backend/config/config.php` (if not already present) and add your `gemini_api_key`.
+5. Open `http://localhost/KrishibondhuAI/KrishiBondhu%20AI/` in your browser.
 
-# Project Description
-KrishiBondhu AI is an AI-powered web platform designed to help farmers in Bangladesh with preliminary crop disease screening, Bengali farming assistance, fertilizer calculation support, and weather-based agricultural advisory.
-  
+### Demo Accounts (from `schema.sql`)
+- **Farmer:** `karim8@gmail.com` / `password`
+- **Admin:** `admin@krishibondhu.ai` / `password`
 
+> **Disclaimer:** KrishiBondhu AI provides preliminary agricultural guidance only and is not a substitute for qualified agricultural officers or laboratory diagnosis.

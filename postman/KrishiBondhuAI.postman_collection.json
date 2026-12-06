@@ -1,0 +1,130 @@
+{
+  "info": {
+    "name": "KrishiBondhu AI API",
+    "description": "REST API collection for KrishiBondhu AI (CSE4104-7B-T04)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost/KrishibondhuAI" }
+  ],
+  "item": [
+    {
+      "name": "Auth - Register",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/register",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"full_name\": \"Test Farmer\",\n  \"phone_number\": \"01799999999\",\n  \"email\": \"farmer@test.com\",\n  \"district\": \"Khulna\",\n  \"land_area_bigha\": 2.0,\n  \"password\": \"password123\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Auth - Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"karim8@gmail.com\",\n  \"password\": \"password\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Auth - Logout",
+      "request": { "method": "POST", "url": "{{baseUrl}}/api/logout" }
+    },
+    {
+      "name": "Profile - Get",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/profile" }
+    },
+    {
+      "name": "Profile - Update",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/profile",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"full_name\": \"Abdul Karim\",\n  \"district\": \"Khulna\",\n  \"upazila\": \"Dumuria\",\n  \"land_area_bigha\": 3.0\n}"
+        }
+      }
+    },
+    {
+      "name": "Disease - Upload Crop Leaf",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/crop/upload",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "crop_id", "value": "1", "type": "text" },
+            { "key": "leaf_image", "type": "file", "src": "" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Disease - Detect",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/disease/detect",
+        "body": { "mode": "raw", "raw": "{\n  \"image_id\": 1\n}" }
+      }
+    },
+    {
+      "name": "Disease - Get Result",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/disease/result?id=1" }
+    },
+    {
+      "name": "AI Assistant - Chat",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/chat",
+        "body": { "mode": "raw", "raw": "{\n  \"message\": \"ধানের পাতায় দাগ হলে কী করব?\",\n  \"input_type\": \"text\"\n}" }
+      }
+    },
+    {
+      "name": "AI Assistant - History",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/chat/history" }
+    },
+    {
+      "name": "Fertilizer - Calculate",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/fertilizer/calculate",
+        "body": { "mode": "raw", "raw": "{\n  \"crop_id\": 1,\n  \"area\": 2.5,\n  \"unit\": \"bigha\"\n}" }
+      }
+    },
+    {
+      "name": "Weather - Check Location",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/weather?location=Khulna" }
+    },
+    {
+      "name": "History - Unified Activity",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/history" }
+    },
+    {
+      "name": "Admin - List Users",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/admin/users" }
+    },
+    {
+      "name": "Admin - Update User",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/admin/users/update",
+        "body": { "mode": "raw", "raw": "{\n  \"user_id\": 1,\n  \"status\": \"active\"\n}" }
+      }
+    },
+    {
+      "name": "Admin - Logs",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/admin/logs" }
+    }
+  ]
+}
